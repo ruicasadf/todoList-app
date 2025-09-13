@@ -1,0 +1,27 @@
+# Игнорировать файлы Gradle
+.gradle/
+build/
+*.gradle
+gradle/
+gradlew
+gradlew.bat
+
+# Игнорировать файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Игнорировать настройки редактора
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Игнорировать логи и временные файлы
+logs/
+*.log
+*.tmp
+*.temp
+
+# Игнорировать зависимости (если будут добавляться)
+node_modules/
+bower_components/
